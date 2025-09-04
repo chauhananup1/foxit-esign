@@ -1,0 +1,321 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/parentLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/toolbarLayout"
+            android:layout_width="match_parent"
+            android:layout_height="?attr/actionBarSize"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <ImageView
+                android:id="@+id/prepareMoreOptionImg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/preparePageToolbarTitleTv"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/ic_more_menu_icon"
+                tools:ignore="ContentDescription" />
+
+            <ImageView
+                android:id="@+id/backImg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/ic_backbutton"
+                tools:ignore="ContentDescription" />
+
+            <Button
+                android:id="@+id/nextBtn"
+                android:layout_width="64dp"
+                android:layout_height="28dp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/app_color_btn_bg"
+                android:text="@string/next"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <TextView
+                android:id="@+id/preparePageToolbarTitleTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:text="@string/_3_4_prepare"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="@dimen/_14ssp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/backImg"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@+id/linearLayout3"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            app:layout_constraintBottom_toBottomOf="@+id/changeDocumentImg"
+            app:layout_constraintEnd_toStartOf="@+id/addMoreDocumentImgBtn"
+            app:layout_constraintStart_toEndOf="@+id/changeDocumentImg"
+            app:layout_constraintTop_toTopOf="@+id/changeDocumentImg">
+
+            <TextView
+                android:id="@+id/documentNameTv"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginStart="8dp"
+                android:layout_marginEnd="16dp"
+                android:drawableEnd="@drawable/ic_downarrow"
+                android:fontFamily="@font/hkgrotesk_bold"
+                android:gravity="center_vertical"
+                android:text="@string/added_documents"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="@dimen/_12ssp"
+
+                tools:ignore="UseCompatTextViewDrawableXml" />
+
+        </LinearLayout>
+
+
+        <ImageView
+            android:id="@+id/addMoreDocumentImgBtn"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            android:layout_marginEnd="16dp"
+            app:layout_constraintBottom_toBottomOf="@+id/changeDocumentImg"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/changeDocumentImg"
+            app:srcCompat="@drawable/ic_baseline_add"
+            app:tint="@color/orange"
+            tools:ignore="ContentDescription" />
+
+        <ImageView
+            android:id="@+id/changeDocumentImg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="10dp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/toolbarLayout"
+            app:srcCompat="@drawable/ic_more_menu_icon"
+            tools:ignore="ContentDescription" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/pdfPageRecyclerview"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="@dimen/_5sdp"
+            android:background="@color/white"
+
+
+            android:visibility="visible"
+            app:layout_constraintBottom_toTopOf="@+id/linearLayout5"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/changeDocumentImg" />
+
+
+        <LinearLayout
+            android:id="@+id/linearLayout5"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/linear_layout_shadow"
+            android:elevation="@dimen/_5sdp"
+            android:orientation="vertical"
+            android:paddingStart="@dimen/_10sdp"
+            android:paddingTop="@dimen/_5sdp"
+            android:paddingEnd="@dimen/_10sdp"
+            android:paddingBottom="@dimen/_5sdp"
+            app:layout_constraintBottom_toTopOf="@+id/horizontalScrollView"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_1sdp"
+                android:background="#269B9B9B" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/showColorView"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_vertical"
+                    android:background="@drawable/add_color_bg" />
+
+                <TextView
+                    android:id="@+id/partyNameTv"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_centerVertical="true"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="8dp"
+                    android:layout_marginEnd="16dp"
+                    android:layout_toEndOf="@+id/showColorView"
+                    android:drawableEnd="@drawable/ic_downarrow"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:gravity="center_vertical"
+                    android:text="@string/added_documents"
+                    android:textColor="@color/toolbarTextColor"
+                    android:textSize="@dimen/_12ssp"
+
+                    tools:ignore="UseCompatTextViewDrawableXml" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:id="@+id/selectedPartyLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/selectedPartyRecyclerView"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+                <Button
+                    android:id="@+id/addRecipientsBtn"
+                    android:layout_width="match_parent"
+                    android:layout_height="32dp"
+                    android:layout_marginTop="8dp"
+                    android:layout_marginBottom="8dp"
+                    android:background="@drawable/documents_row_item_btn_bg"
+                    android:text="@string/add_recipients"
+                    android:textAllCaps="false"
+                    android:textColor="@color/tab_selected_color"
+                    tools:ignore="TouchTargetSizeCheck" />
+            </LinearLayout>
+
+
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:id="@+id/horizontalScrollView"
+            android:layout_width="wrap_content"
+            android:layout_height="45dp"
+            android:scrollbars="none"
+            app:layout_constraintBottom_toTopOf="@+id/optionFieldRecyclerview"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="1.0"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <RadioGroup
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_gravity="center_vertical"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <RadioButton
+                    android:id="@+id/signatureFieldRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:checked="true"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:paddingStart="@dimen/_20sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_20sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:switchTextAppearance="@style/FieldsView.Active"
+                    android:text="@string/signature_fields"
+                    android:textAppearance="@style/FieldsView"
+                    android:textColor="@color/radio_button_text_selector"
+
+                    tools:ignore="TouchTargetSizeCheck,TextContrastCheck" />
+
+                <RadioButton
+                    android:id="@+id/dataEntryFieldRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:paddingStart="@dimen/_20sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_20sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:switchTextAppearance="@style/FieldsView.Active"
+                    android:text="@string/data_entry_fields"
+                    android:textAppearance="@style/FieldsView"
+                    android:textColor="@color/radio_button_text_selector"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <RadioButton
+                    android:id="@+id/advanceFieldRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_5sdp"
+                    android:layout_marginEnd="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:paddingStart="@dimen/_20sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_20sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:switchTextAppearance="@style/FieldsView.Active"
+                    android:text="@string/advanced_fields"
+                    android:textAppearance="@style/FieldsView"
+                    android:textColor="@color/radio_button_text_selector"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+
+            </RadioGroup>
+
+        </HorizontalScrollView>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/optionFieldRecyclerview"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/horizontalScrollView"
+            tools:listitem="@layout/option_field__row_item" />
+
+        <RelativeLayout
+            android:id="@+id/viewId"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@+id/linearLayout5"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

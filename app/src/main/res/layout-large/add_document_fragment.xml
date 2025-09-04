@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:id="@+id/addButtonLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent">
+
+            <Button
+                android:id="@+id/addMoreDocumentBtn"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/documents_row_item_btn_bg"
+                android:text="@string/add_documents"
+                android:textAllCaps="false"
+                android:textColor="@color/tab_selected_color"
+                android:textSize="@dimen/_12ssp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <Button
+                android:id="@+id/addMoreTempBtn"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:layout_marginStart="16dp"
+                android:layout_marginEnd="16dp"
+                android:layout_marginBottom="16dp"
+                android:background="@drawable/documents_row_item_btn_bg"
+                android:text="@string/add_template"
+                android:textAllCaps="false"
+                android:textColor="@color/tab_selected_color"
+                android:textSize="@dimen/_12ssp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                tools:ignore="TouchTargetSizeCheck" />
+        </RelativeLayout>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/toolbarLayout"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_50sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:id="@+id/backImgLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="match_parent"
+                android:orientation="horizontal"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <TextView
+                    android:id="@+id/homeTv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_marginStart="10dp"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:padding="@dimen/_2sdp"
+                    android:paddingEnd="@dimen/_2sdp"
+                    android:text="@string/home"
+                    android:textSize="@dimen/_16ssp"
+                    android:visibility="gone" />
+
+                <ImageView
+                    android:id="@+id/backImg"
+                    android:layout_width="@dimen/_24sdp"
+                    android:layout_height="@dimen/_24sdp"
+                    android:layout_gravity="center_vertical"
+                    app:srcCompat="@drawable/ic_backbutton"
+                    tools:ignore="ContentDescription" />
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/toolbarTitleTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="20dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:text="@string/_1_4_add_documents"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="@dimen/_14ssp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/backImgLayout"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <Button
+                android:id="@+id/firstNextBtn"
+                android:layout_width="@dimen/_60sdp"
+                android:layout_height="@dimen/_24sdp"
+                android:layout_marginEnd="10dp"
+                android:background="@drawable/app_color_btn_bg"
+                android:text="@string/next"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                tools:ignore="TouchTargetSizeCheck" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <LinearLayout
+            android:id="@+id/listLayout"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_marginBottom="@dimen/_16sdp"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toTopOf="@+id/addButtonLayout"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/pageSubtitleTv">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:id="@+id/envelopeNameParentLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:visibility="gone">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/envelopeNameLayout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="16dp"
+                    android:layout_marginTop="24dp"
+                    android:layout_marginEnd="16dp"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent">
+
+
+                    <androidx.cardview.widget.CardView
+                        android:id="@+id/itemCardView"
+
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        app:cardBackgroundColor="@android:color/white"
+                        app:cardCornerRadius="@dimen/_4sdp"
+                        app:cardUseCompatPadding="true"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent">
+
+                        <LinearLayout
+
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical">
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@+id/realPartyLayout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content">
+
+
+                                <ImageView
+                                    android:id="@+id/expandImgBtn"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="16dp"
+                                    app:layout_constraintBottom_toBottomOf="@+id/templatesNameTv"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintTop_toTopOf="@+id/templatesNameTv"
+                                    app:srcCompat="@drawable/ic_editsign" />
+
+
+                                <TextView
+                                    android:id="@+id/templatesNameTv"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginTop="10dp"
+                                    android:layout_marginBottom="10dp"
+                                    android:gravity="start"
+                                    android:text="aC"
+                                    android:textColor="@color/toolbarTextColor"
+                                    android:textSize="@dimen/_10ssp"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintEnd_toStartOf="@+id/expandImgBtn"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:id="@+id/temPartyLayout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:visibility="gone">
+
+
+                                <ImageView
+                                    android:id="@+id/expandImgBtnSecond"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="16dp"
+                                    app:layout_constraintBottom_toBottomOf="@+id/thumbnailINameSecond"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintTop_toTopOf="@+id/thumbnailINameSecond"
+                                    app:srcCompat="@drawable/ic_downarrow" />
+
+                                <ImageView
+                                    android:id="@+id/collapseImgBtnSecond"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginEnd="16dp"
+                                    android:visibility="gone"
+                                    app:layout_constraintBottom_toBottomOf="@+id/thumbnailINameSecond"
+                                    app:layout_constraintEnd_toEndOf="parent"
+                                    app:layout_constraintTop_toTopOf="@+id/thumbnailINameSecond"
+                                    app:srcCompat="@drawable/ic_uparrow" />
+
+                                <EditText
+                                    android:id="@+id/roleOptionalTv"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="40dp"
+                                    android:layout_marginStart="@dimen/_60sdp"
+                                    android:layout_marginEnd="@dimen/_40sdp"
+                                    android:background="@drawable/add_signer_search_view_bg"
+                                    android:fontFamily="@font/hkgrotesk_semibold"
+                                    android:hint="@string/role_optional"
+                                    android:paddingStart="@dimen/_10sdp"
+                                    android:paddingEnd="@dimen/_10sdp"
+                                    android:text=""
+                                    android:textColor="@color/hintColor"
+                                    android:textSize="@dimen/_16ssp"
+                                    app:layout_constraintBottom_toBottomOf="@+id/thumbnailINameSecond"
+                                    app:layout_constraintStart_toEndOf="@+id/thumbnailINameSecond"
+                                    app:layout_constraintTop_toTopOf="@+id/thumbnailINameSecond" />
+
+
+                                <TextView
+                                    android:id="@+id/thumbnailINameSecond"
+                                    android:layout_width="@dimen/_40sdp"
+                                    android:layout_height="@dimen/_40sdp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginTop="10dp"
+                                    android:layout_marginBottom="10dp"
+                                    android:gravity="center"
+                                    android:text="aC"
+                                    android:textColor="@color/white"
+                                    android:textSize="@dimen/_14ssp"
+                                    app:layout_constraintBottom_toBottomOf="parent"
+                                    app:layout_constraintStart_toStartOf="parent"
+                                    app:layout_constraintTop_toTopOf="parent" />
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+
+                            <LinearLayout
+                                android:id="@+id/emailOptionLayout"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="vertical"
+                                android:visibility="gone">
+
+                                <TextView
+                                    android:id="@+id/fillOutAndSignTv"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="40dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginTop="10dp"
+                                    android:layout_marginEnd="10dp"
+                                    android:layout_marginBottom="@dimen/_10sdp"
+                                    android:background="@drawable/add_signer_email_view_bg"
+                                    android:drawableEnd="@drawable/ic_downarrow"
+                                    android:fontFamily="@font/hkgrotesk_semibold"
+                                    android:gravity="center_vertical"
+                                    android:paddingStart="10dp"
+                                    android:paddingEnd="15dp"
+                                    android:text="@string/fill_out_fields_and_sign"
+                                    android:textColor="@color/addSignerBorderColor"
+                                    android:textSize="@dimen/_16ssp" />
+
+                                <LinearLayout
+                                    android:id="@+id/inPersonSigningLayout"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="42dp"
+                                    android:layout_marginStart="10dp"
+                                    android:layout_marginTop="10dp"
+                                    android:layout_marginEnd="10dp"
+                                    android:background="@drawable/add_signer_email_view_bg"
+                                    android:orientation="vertical"
+                                    android:visibility="gone">
+
+                                    <TextView
+                                        android:id="@+id/changeRecipientsTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="40dp"
+                                        android:layout_gravity="center"
+                                        android:layout_marginStart="1.5dp"
+                                        android:layout_marginTop="1.8dp"
+                                        android:layout_marginEnd="1.5dp"
+                                        android:layout_marginBottom="2.1dp"
+                                        android:drawableEnd="@drawable/ic_downarrow"
+                                        android:fontFamily="@font/hkgrotesk_semibold"
+                                        android:gravity="center_vertical"
+                                        android:paddingStart="10dp"
+                                        android:paddingEnd="15dp"
+                                        android:text="anup@gmail.com"
+                                        android:textColor="@color/addSignerBorderColor"
+                                        android:textSize="@dimen/_16ssp" />
+
+
+                                </LinearLayout>
+
+                                <LinearLayout
+                                    android:id="@+id/authenticationLayout"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="wrap_content"
+                                    android:orientation="vertical"
+                                    android:visibility="gone">
+
+                                    <TextView
+                                        android:id="@+id/authenticationLevelTv"
+                                        android:layout_width="match_parent"
+                                        android:layout_height="40dp"
+                                        android:layout_marginStart="10dp"
+                                        android:layout_marginTop="10dp"
+                                        android:layout_marginEnd="10dp"
+                                        android:background="@drawable/add_signer_email_view_bg"
+                                        android:drawableEnd="@drawable/ic_downarrow"
+                                        android:fontFamily="@font/hkgrotesk_semibold"
+                                        android:gravity="center_vertical"
+                                        android:paddingStart="10dp"
+                                        android:paddingEnd="15dp"
+                                        android:text="@string/email_two_factor_authentication"
+                                        android:textColor="@color/addSignerBorderColor"
+                                        android:textSize="@dimen/_16ssp" />
+
+
+                                </LinearLayout>
+
+                                <CheckBox
+                                    android:id="@+id/selectThisPersonAsInCheckBox"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="30dp"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginBottom="10dp"
+                                    android:buttonTint="@color/tab_selected_color"
+                                    android:fontFamily="@font/hkgrotesk_semibold"
+                                    android:text="@string/select_this_person_as_in_person_signer"
+                                    android:textColor="@color/addSignerBorderColor"
+                                    android:textSize="@dimen/_16ssp"
+                                    android:visibility="gone" />
+
+                                <CheckBox
+                                    android:id="@+id/signerNameUpdateCheckBox"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="30dp"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginBottom="10dp"
+                                    android:buttonTint="@color/tab_selected_color"
+                                    android:fontFamily="@font/hkgrotesk_semibold"
+                                    android:text="@string/signer_name_update_mandatory"
+                                    android:textColor="@color/addSignerBorderColor"
+                                    android:textSize="@dimen/_16ssp"
+                                    android:visibility="visible" />
+
+                                <CheckBox
+                                    android:id="@+id/allowOnlyOnePersonSignCheckBox"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:layout_marginStart="30dp"
+                                    android:layout_marginTop="8dp"
+                                    android:layout_marginBottom="10dp"
+                                    android:buttonTint="@color/tab_selected_color"
+                                    android:fontFamily="@font/hkgrotesk_semibold"
+                                    android:text="@string/allowOnly"
+                                    android:textColor="@color/addSignerBorderColor"
+                                    android:textSize="@dimen/_16ssp"
+                                    android:visibility="gone" />
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </androidx.cardview.widget.CardView>
+
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+                <TextView
+                    android:id="@+id/signerTagTv"
+                    android:layout_width="wrap_content"
+                    android:layout_height="@dimen/_22sdp"
+                    android:layout_marginStart="@dimen/_15sdp"
+                    android:layout_marginTop="@dimen/_10sdp"
+                    android:background="@drawable/add_signer_search_view_bg"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:gravity="center"
+                    android:paddingStart="@dimen/_8sdp"
+                    android:paddingEnd="@dimen/_8sdp"
+                    android:text="@string/envelope_name"
+                    android:textColor="@color/signerTagColor"
+                    android:textSize="@dimen/_10ssp"
+
+                    app:layout_constraintBottom_toTopOf="@+id/envelopeNameLayout"
+                    app:layout_constraintStart_toStartOf="@+id/envelopeNameLayout"
+                    app:layout_constraintTop_toTopOf="@+id/envelopeNameLayout" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/addedDocumentRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="@dimen/_24sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:layout_marginBottom="@dimen/_8sdp"
+                app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+
+
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/pageTitleTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="18dp"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/hkgrotesk_bold"
+            android:text="@string/added_documents"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/toolbarLayout" />
+
+        <TextView
+            android:id="@+id/pageSubtitleTv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="8dp"
+            android:fontFamily="@font/hkgrotesk_medium"
+            android:gravity="center_vertical"
+            android:text="@string/you_may_add_more_documents_and_reorder_them_here"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/pageTitleTv"
+            app:layout_constraintTop_toBottomOf="@+id/pageTitleTv" />
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

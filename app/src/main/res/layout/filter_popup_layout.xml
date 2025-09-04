@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_4sdp"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="@dimen/_4sdp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_40sdp">
+
+
+            <ImageView
+                android:id="@+id/aToZImageView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent"
+                app:srcCompat="@drawable/ic_alphabet_a_z" />
+
+
+            <TextView
+                android:id="@+id/alphabeticallyTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:text="@string/alphabetical_order"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@+id/aToZImageView"
+                app:layout_constraintStart_toEndOf="@+id/aToZImageView"
+                app:layout_constraintTop_toTopOf="@+id/aToZImageView" />
+
+            <ImageView
+                android:id="@+id/imageView14"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:visibility="gone"
+                app:layout_constraintStart_toStartOf="@+id/aToZImageView"
+                app:layout_constraintTop_toBottomOf="@+id/aToZImageView"
+                app:srcCompat="@drawable/ic_date_new_first" />
+
+            <TextView
+                android:id="@+id/textView23"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:text="@string/date_modified"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="16sp"
+                android:visibility="gone"
+                app:layout_constraintBottom_toBottomOf="@+id/imageView14"
+                app:layout_constraintStart_toEndOf="@+id/imageView14"
+                app:layout_constraintTop_toTopOf="@+id/imageView14" />
+
+            <ImageView
+                android:id="@+id/dateImageView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:paddingBottom="16dp"
+                app:layout_constraintStart_toStartOf="@+id/aToZImageView"
+                app:layout_constraintTop_toBottomOf="@+id/aToZImageView"
+                app:srcCompat="@drawable/ic_date_new_first" />
+
+            <TextView
+                android:id="@+id/dateModifiTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:paddingBottom="16dp"
+                android:text="@string/date_modified"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@+id/dateImageView"
+                app:layout_constraintStart_toEndOf="@+id/dateImageView"
+                app:layout_constraintTop_toTopOf="@+id/dateImageView" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

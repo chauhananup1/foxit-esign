@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@color/white"
+        app:cardCornerRadius="16dp">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/textView2"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_marginTop="16dp"
+                android:layout_marginEnd="16dp"
+                android:fontFamily="@font/hkgrotesk_bold"
+                android:gravity="center"
+                android:text="@string/upload_image"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="16sp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <LinearLayout
+                android:id="@+id/chooseBtnLayout"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="16dp"
+                android:visibility="visible"
+                app:layout_constraintEnd_toEndOf="@+id/textView2"
+                app:layout_constraintStart_toStartOf="@+id/textView2"
+                app:layout_constraintTop_toBottomOf="@+id/textView2">
+
+                <RelativeLayout
+                    android:id="@+id/chooseImageLayout"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:background="@drawable/new_party_envelope_view_bg"
+                    app:layout_constraintEnd_toEndOf="@+id/chooseBtnLayout"
+                    app:layout_constraintStart_toStartOf="@+id/chooseBtnLayout"
+                    app:layout_constraintTop_toBottomOf="@+id/chooseBtnLayout"
+                    tools:ignore="InvalidId">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_centerInParent="true"
+                        android:drawableStart="@drawable/ic_upload_proper"
+                        android:drawablePadding="10dp"
+                        android:fontFamily="@font/hkgrotesk_semibold"
+                        android:text="@string/choose_file"
+                        android:textColor="@color/toolbarTextColor"
+                        android:textSize="14sp"
+                        tools:ignore="UnusedAttribute,UseCompatTextViewDrawableXml" />
+                </RelativeLayout>
+
+                <TextView
+                    android:id="@+id/fileNameTv"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:gravity="start|center_vertical"
+                    android:paddingStart="2dp"
+                    android:paddingEnd="2dp"
+                    android:text="@string/no_file_chosen"
+                    android:textSize="14sp" />
+
+                <ImageView
+                    android:id="@+id/clearImage"
+                    android:layout_width="wrap_content"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight=".25"
+                    android:gravity="center"
+                    android:src="@drawable/ic_cross"
+                    android:text="@string/no_file_chosen" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/fileNameLayout"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="16dp"
+                android:visibility="gone"
+                app:layout_constraintEnd_toEndOf="@+id/textView2"
+                app:layout_constraintStart_toStartOf="@+id/textView2"
+                app:layout_constraintTop_toBottomOf="@+id/textView2">
+
+
+                <TextView
+
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center_vertical"
+                    android:layout_weight="3"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:text="dssdgsdg"
+                    android:textColor="@color/toolbarTextColor"
+                    android:textSize="14sp"
+                    tools:ignore="UnusedAttribute,UseCompatTextViewDrawableXml" />
+
+
+            </LinearLayout>
+
+
+            <RelativeLayout
+                android:id="@+id/uploadImageLayout"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_marginTop="16dp"
+                android:background="@drawable/documents_row_item_btn_bg"
+                android:visibility="visible"
+                app:layout_constraintEnd_toEndOf="@+id/chooseBtnLayout"
+                app:layout_constraintStart_toStartOf="@+id/chooseBtnLayout"
+                app:layout_constraintTop_toBottomOf="@+id/chooseBtnLayout"
+                tools:ignore="InvalidId">
+
+                <TextView
+                    android:id="@+id/uploadImageBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerInParent="true"
+                    android:drawableStart="@drawable/ic_image_field"
+                    android:drawablePadding="10dp"
+                    android:drawableTint="@color/tab_selected_color"
+                    android:fontFamily="@font/hkgrotesk_semibold"
+                    android:text="@string/upload_image"
+                    android:textColor="@color/tab_selected_color"
+                    android:textSize="14sp"
+                    tools:ignore="UnusedAttribute,UseCompatTextViewDrawableXml" />
+            </RelativeLayout>
+
+            <TextView
+                android:id="@+id/textView58"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="· Please upload image with the width 120 px and height 50px;"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="@+id/uploadImageLayout"
+                app:layout_constraintStart_toStartOf="@+id/uploadImageLayout"
+                app:layout_constraintTop_toBottomOf="@+id/uploadImageLayout" />
+
+            <TextView
+                android:id="@+id/textView59"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="· Supported formats - PNG, JPG, JPEG"
+                android:textSize="13sp"
+                app:layout_constraintEnd_toEndOf="@+id/uploadImageLayout"
+                app:layout_constraintStart_toStartOf="@+id/uploadImageLayout"
+                app:layout_constraintTop_toBottomOf="@+id/textView58" />
+
+            <TextView
+                android:id="@+id/textView60"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="· Maximum image upload size is 5 Mb"
+                android:textSize="13sp"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="@+id/uploadImageLayout"
+                app:layout_constraintStart_toStartOf="@+id/uploadImageLayout"
+                app:layout_constraintTop_toBottomOf="@+id/textView59" />
+
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.cardview.widget.CardView>
+</layout>

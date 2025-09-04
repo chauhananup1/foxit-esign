@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/dashboard_graph"
+    app:startDestination="@id/homeFragment">
+
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.foxitesign.presentation.dashboard.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/home_fragment" >
+        <action
+            android:id="@+id/action_homeFragment_to_settingFragment"
+            app:destination="@id/settingFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_documentsFragment"
+            app:destination="@id/documentsFragment" />
+        <action
+            android:id="@+id/action_homeFragment_to_templatesFragment"
+            app:destination="@id/templatesFragment" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/documentsFragment"
+        android:name="com.foxitesign.presentation.dashboard.documents.DocumentsFragment"
+        android:label="Documents"
+        tools:layout="@layout/documents_fragment" />
+    <fragment
+        android:id="@+id/templatesFragment"
+        android:name="com.foxitesign.presentation.dashboard.tmplates.TemplatesFragment"
+        android:label="Templates"
+        tools:layout="@layout/templates_fragment" />
+    <fragment
+        android:id="@+id/settingFragment"
+        android:name="com.foxitesign.presentation.dashboard.SettingFragment"
+        android:label="Settings"
+        tools:layout="@layout/setting_fragment" />
+</navigation>

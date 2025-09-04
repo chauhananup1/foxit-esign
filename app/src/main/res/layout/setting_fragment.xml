@@ -1,0 +1,371 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="@dimen/_10sdp"
+        android:layout_marginEnd="@dimen/_10sdp"
+        android:orientation="vertical">
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/useDatSettingLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/textView34"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:text="@string/data_usage_"
+                android:textColor="@color/settingTextColor"
+                android:textSize="@dimen/_12ssp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView35"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="@string/sync_using_mobile_data"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@+id/textView34"
+                app:layout_constraintTop_toBottomOf="@+id/textView34" />
+
+
+            <com.foxitesign.presentation.utils.SwitchButton
+                android:id="@+id/switch2"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                app:layout_constraintBottom_toBottomOf="@+id/textView35"
+                app:layout_constraintEnd_toEndOf="parent"
+
+
+                app:layout_constraintTop_toBottomOf="@+id/textView34"
+                app:sb_checkedbutton_color="@color/white"
+                app:sb_uncheckbutton_color="@color/white"
+                app:sb_uncheckedBackgroundColor="#EFEFF4"
+                tools:ignore="UseSwitchCompatOrMaterialXml,TouchTargetSizeCheck" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <View
+            android:id="@+id/viewId"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1dp"
+            android:background="@color/settingSeparatorColor"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/useDatSettingLayout"
+            app:layout_constraintTop_toBottomOf="@+id/useDatSettingLayout" />
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/onlineSettingLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="@+id/viewId"
+            app:layout_constraintTop_toBottomOf="@+id/viewId">
+
+            <TextView
+                android:id="@+id/textView36"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:text="@string/offline_set"
+                android:textColor="@color/settingTextColor"
+                android:textSize="13sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <TextView
+                android:id="@+id/textView37"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="@string/offline_mode"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@+id/textView36"
+                app:layout_constraintTop_toBottomOf="@+id/textView36" />
+
+
+            <TextView
+                android:id="@+id/textView38"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:text="@string/use_the_app_without_data_services"
+                android:textColor="#4B4B4B"
+                android:textSize="13sp"
+                app:layout_constraintStart_toStartOf="@+id/textView37"
+                app:layout_constraintTop_toBottomOf="@+id/textView37" />
+
+            <View
+                android:id="@+id/viewId1"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_1dp"
+                android:background="@color/settingSeparatorColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/textView38"
+                app:layout_constraintTop_toBottomOf="@+id/textView38" />
+
+
+            <com.foxitesign.presentation.utils.SwitchButton
+                android:id="@+id/switch3"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:text=""
+                app:layout_constraintBottom_toBottomOf="@+id/textView38"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="@+id/textView37"
+                app:layout_constraintVertical_bias="0.0"
+                app:sb_checkedbutton_color="@color/white"
+                app:sb_uncheckbutton_color="@color/white"
+                app:sb_uncheckedBackgroundColor="#EFEFF4"
+                tools:ignore="UseSwitchCompatOrMaterialXml,TouchTargetSizeCheck" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/autoSynkLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="@+id/onlineSettingLayout"
+            app:layout_constraintTop_toBottomOf="@+id/onlineSettingLayout">
+
+            <TextView
+                android:id="@+id/textView39"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="@string/auto_sync_files_after_offline_session"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <View
+                android:id="@+id/viewId2"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_1dp"
+                android:background="@color/settingSeparatorColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/textView39"
+                app:layout_constraintTop_toBottomOf="@+id/textView39" />
+
+
+            <com.foxitesign.presentation.utils.SwitchButton
+                android:id="@+id/switch4"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:text=""
+                app:layout_constraintBottom_toBottomOf="@+id/textView39"
+                app:layout_constraintEnd_toEndOf="parent"
+
+
+                app:layout_constraintTop_toTopOf="@+id/textView39"
+                app:sb_checkedbutton_color="@color/white"
+                app:sb_uncheckbutton_color="@color/white"
+                app:sb_uncheckedBackgroundColor="#EFEFF4"
+                tools:ignore="UseSwitchCompatOrMaterialXml,TouchTargetSizeCheck" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:id="@+id/securityLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="@+id/autoSynkLayout"
+            app:layout_constraintTop_toBottomOf="@+id/autoSynkLayout">
+
+            <TextView
+                android:id="@+id/textView40"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:text="@string/security_settings"
+                android:textColor="@color/settingTextColor"
+                android:textSize="13sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/textView41"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+                android:gravity="center_vertical"
+                android:text="@string/enable_biometrics"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                app:layout_constraintStart_toStartOf="@+id/textView40"
+                app:layout_constraintTop_toBottomOf="@+id/textView40" />
+
+            <TextView
+                android:id="@+id/textView42"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:text="@string/face_recognition_fingerprints_or_irises"
+                android:textColor="#4B4B4B"
+                android:textSize="13sp"
+                app:layout_constraintStart_toStartOf="@+id/textView41"
+                app:layout_constraintTop_toBottomOf="@+id/textView41" />
+
+            <com.foxitesign.presentation.utils.SwitchButton
+                android:id="@+id/switch5"
+                android:layout_width="60dp"
+                android:layout_height="wrap_content"
+                android:text=""
+                app:layout_constraintBottom_toBottomOf="@+id/textView42"
+                app:layout_constraintEnd_toEndOf="parent"
+
+                app:layout_constraintTop_toTopOf="@+id/textView41"
+                app:sb_checkedbutton_color="@color/white"
+                app:sb_uncheckbutton_color="@color/white"
+                app:sb_uncheckedBackgroundColor="#EFEFF4"
+                tools:ignore="UseSwitchCompatOrMaterialXml,TouchTargetSizeCheck" />
+
+            <View
+                android:id="@+id/viewId3"
+                android:layout_width="0dp"
+                android:layout_height="@dimen/_1dp"
+                android:background="@color/settingSeparatorColor"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="@+id/textView42"
+                app:layout_constraintTop_toBottomOf="@+id/textView42" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+
+        <TextView
+            android:id="@+id/textView43"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:fontFamily="@font/hkgrotesk_medium"
+            android:text="@string/general_settings"
+            android:textColor="@color/settingTextColor"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="@+id/securityLayout"
+            app:layout_constraintTop_toBottomOf="@+id/securityLayout" />
+
+        <TextView
+            android:id="@+id/supportTv"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:gravity="center_vertical"
+            android:text="@string/support"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="@+id/textView43"
+            app:layout_constraintTop_toBottomOf="@+id/textView43" />
+
+        <View
+            android:id="@+id/viewId4"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1dp"
+            android:background="@color/settingSeparatorColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/supportTv"
+            app:layout_constraintTop_toBottomOf="@+id/supportTv" />
+
+
+        <TextView
+            android:id="@+id/feedBackTv"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:gravity="center_vertical"
+            android:text="@string/feedback"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="@+id/viewId4"
+            app:layout_constraintTop_toBottomOf="@+id/viewId4" />
+
+        <View
+            android:id="@+id/viewId5"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1dp"
+            android:background="@color/settingSeparatorColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/feedBackTv"
+            app:layout_constraintTop_toBottomOf="@+id/feedBackTv" />
+
+        <TextView
+            android:id="@+id/termsAndConditionTv"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:gravity="center_vertical"
+            android:text="@string/terms_of_service"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="@+id/viewId5"
+            app:layout_constraintTop_toBottomOf="@+id/viewId5" />
+
+        <View
+            android:id="@+id/viewId6"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1dp"
+            android:background="@color/settingSeparatorColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/termsAndConditionTv"
+            app:layout_constraintTop_toBottomOf="@+id/termsAndConditionTv" />
+
+        <TextView
+            android:id="@+id/privacyAndPolicyTv"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:gravity="center_vertical"
+            android:text="@string/privacy_policy"
+            android:textColor="@color/black"
+            android:textSize="@dimen/_14ssp"
+            app:layout_constraintStart_toStartOf="@+id/viewId6"
+            app:layout_constraintTop_toBottomOf="@+id/viewId6" />
+
+        <View
+            android:id="@+id/viewId7"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_1dp"
+            android:background="@color/settingSeparatorColor"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/privacyAndPolicyTv"
+            app:layout_constraintTop_toBottomOf="@+id/privacyAndPolicyTv" />
+
+    </LinearLayout>
+
+
+</layout>

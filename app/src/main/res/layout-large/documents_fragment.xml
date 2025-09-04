@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/documentsRecyclerView"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="@dimen/_80sdp"
+            app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/checkBox" />
+
+        <HorizontalScrollView
+            android:id="@+id/horizontalScrollView"
+            android:layout_width="wrap_content"
+            android:layout_height="?attr/actionBarSize"
+            android:scrollbars="none"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <RadioGroup
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:gravity="center_vertical"
+                android:layout_gravity="center_vertical"
+                android:orientation="horizontal"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <RadioButton
+                    android:id="@+id/allRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:checked="true"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:paddingStart="@dimen/_30sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_30sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:text="@string/all"
+                    android:textColor="@color/radio_button_text_selector"
+                    android:textSize="14sp"
+                    tools:ignore="TouchTargetSizeCheck,TextContrastCheck" />
+
+                <RadioButton
+                    android:id="@+id/waitingRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:paddingStart="@dimen/_30sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_30sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:text="@string/waiting"
+                    android:textColor="@color/radio_button_text_selector"
+                    android:textSize="14sp"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <RadioButton
+                    android:id="@+id/sentRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:paddingStart="@dimen/_30sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_30sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:text="@string/sent"
+                    android:textColor="@color/radio_button_text_selector"
+                    android:textSize="14sp"
+                    tools:ignore="TouchTargetSizeCheck" />
+
+                <RadioButton
+                    android:id="@+id/draftRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:paddingStart="@dimen/_30sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_30sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:text="@string/draft"
+                    android:textColor="@color/radio_button_text_selector"
+                    android:textSize="14sp" />
+
+                <RadioButton
+                    android:id="@+id/completedRadioButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="27dp"
+                    android:layout_marginStart="@dimen/_10sdp"
+                    android:layout_marginEnd="@dimen/_10sdp"
+                    android:background="@drawable/radio_button_selector_bg"
+                    android:button="@null"
+                    android:fontFamily="@font/hkgrotesk_bold"
+                    android:paddingStart="@dimen/_30sdp"
+                    android:paddingTop="@dimen/_3sdp"
+                    android:paddingEnd="@dimen/_30sdp"
+                    android:paddingBottom="@dimen/_3sdp"
+                    android:text="@string/completed"
+                    android:textColor="@color/radio_button_text_selector"
+                    android:textSize="14sp" />
+            </RadioGroup>
+
+        </HorizontalScrollView>
+
+        <CheckBox
+            android:id="@+id/checkBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_10sdp"
+            android:text="@string/select_all"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:textSize="16sp"
+            android:textColor="@color/toolbarTextColor"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/horizontalScrollView"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <ImageView
+            android:id="@+id/filterImg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            app:layout_constraintBottom_toBottomOf="@+id/menuMoreImg"
+            app:layout_constraintEnd_toStartOf="@+id/menuMoreImg"
+            app:layout_constraintTop_toTopOf="@+id/menuMoreImg"
+            app:srcCompat="@drawable/ic_filter" />
+
+        <ImageView
+            android:id="@+id/menuMoreImg"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="16dp"
+            app:layout_constraintBottom_toBottomOf="@+id/checkBox"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/checkBox"
+            app:layout_constraintVertical_bias="0.2"
+            app:srcCompat="@drawable/ic_more_menu_icon" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_login">
+
+
+        <ImageView
+            android:id="@+id/imageView9"
+            android:layout_width="@dimen/_123sdp"
+            android:layout_height="@dimen/_51sdp"
+            android:layout_marginStart="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_25sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/foxit_esign_logo"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/textView13"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/_14sdp"
+            android:fontFamily="@font/hkgrotesk_medium"
+            android:gravity="start"
+            android:text="Send and Sign agreement on the go!"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_16sdp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="@+id/imageView9"
+            app:layout_constraintTop_toBottomOf="@+id/imageView9" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/rectangle_login_bg"
+            android:orientation="vertical"
+            app:layout_constraintBottom_toBottomOf="parent">
+
+            <Button
+                android:id="@+id/login_btn"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_20sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:background="@drawable/login_btn_bg_new"
+                android:fontFamily="@font/hkgrotesk_bold"
+                android:text="Log in with email"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_14ssp"
+                app:layout_constraintBottom_toTopOf="@+id/google_signin_btn"
+                app:layout_constraintEnd_toEndOf="@+id/google_signin_btn"
+                app:layout_constraintStart_toStartOf="@+id/google_signin_btn"
+                tools:ignore="TouchTargetSizeCheck" />
+
+            <Button
+                android:id="@+id/google_signin_btn"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_16sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:background="@drawable/login__google_btn_bg"
+                android:drawableStart="@drawable/ic_logo_googleg_48dp"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:gravity="center"
+                android:paddingStart="@dimen/_10sdp"
+                android:text="Sign in with Google"
+                android:textAllCaps="false"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="@dimen/_14ssp"
+                app:layout_constraintBottom_toTopOf="@+id/google_signin_btn"
+                app:layout_constraintEnd_toEndOf="@+id/google_signin_btn"
+                app:layout_constraintStart_toStartOf="@+id/google_signin_btn"
+                tools:ignore="TouchTargetSizeCheck" />
+
+
+            <TextView
+                android:id="@+id/or_text"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:fontFamily="@font/hkgrotesk_bold"
+                android:gravity="center"
+                android:text="@string/or"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="@dimen/_18sdp"
+                app:layout_constraintBottom_toTopOf="@+id/create_new_account"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <Button
+                android:id="@+id/create_new_account"
+                android:layout_width="match_parent"
+                android:layout_height="@dimen/_42sdp"
+                android:layout_marginStart="@dimen/_16sdp"
+                android:layout_marginTop="@dimen/_10sdp"
+                android:layout_marginEnd="@dimen/_16sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                android:background="@drawable/create_account_btn_bg"
+                android:fontFamily="@font/hkgrotesk_medium"
+                android:text="Create New Account"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textSize="@dimen/_12ssp"
+                app:layout_constraintBottom_toTopOf="@+id/google_signin_btn"
+                app:layout_constraintEnd_toEndOf="@+id/google_signin_btn"
+                app:layout_constraintStart_toStartOf="@+id/google_signin_btn"
+                tools:ignore="TouchTargetSizeCheck" />
+
+        </LinearLayout>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

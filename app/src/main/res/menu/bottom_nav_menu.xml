@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/home_selector"
+        android:title="@string/home"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/documentsFragment"
+        android:icon="@drawable/documents_selector"
+
+        android:title="@string/documents"
+        app:showAsAction="always" />
+
+    <item
+        android:checkable="false"
+        android:enabled="false"
+        android:icon="@drawable/documents_selector"
+        android:title=""
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/templatesFragment"
+        android:icon="@drawable/templates_selector"
+        android:title="@string/templates"
+        app:showAsAction="always" />
+
+    <item
+        android:id="@+id/settingFragment"
+        android:icon="@drawable/settings_selector"
+        android:title="@string/settings"
+        app:showAsAction="always" />
+
+</menu>

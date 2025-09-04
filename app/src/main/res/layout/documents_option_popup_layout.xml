@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="296dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/_4sdp"
+        app:cardBackgroundColor="@android:color/white"
+        app:cardCornerRadius="@dimen/_4sdp"
+        app:cardUseCompatPadding="true"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:padding="@dimen/_10sdp">
+
+
+            <ImageView
+                android:id="@+id/imageIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+
+            <TextView
+                android:id="@+id/sendSelectedTemplatesTv"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_vertical"
+                android:layout_marginStart="10dp"
+                android:fontFamily="@font/hkgrotesk_semibold"
+
+                android:text="@string/send_selected_template_s"
+                android:textColor="@color/toolbarTextColor"
+                android:textSize="16sp"
+                app:layout_constraintBottom_toBottomOf="@+id/imageIcon"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@+id/imageIcon"
+                app:layout_constraintTop_toTopOf="@+id/imageIcon" />
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView14"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="24dp"-->
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView13"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView13"-->
+            <!--                app:srcCompat="@drawable/ic_apply_labels" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView23"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:text="@string/apply_levels"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                android:textSize="16sp"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView14"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView14"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView14" />-->
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView16"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="24dp"-->
+
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView14"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView14"-->
+            <!--                app:srcCompat="@drawable/ic_create_labels" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView24"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                android:text="@string/create_levels"-->
+            <!--                android:textSize="16sp"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView16"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView16"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView16" />-->
+
+
+            <!--            <View-->
+            <!--                android:id="@+id/viewId"-->
+            <!--                android:layout_width="match_parent"-->
+            <!--                android:layout_height="@dimen/_1dp"-->
+            <!--                android:layout_marginTop="8dp"-->
+            <!--                android:background="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView16" />-->
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView17"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="24dp"-->
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView16"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/viewId"-->
+            <!--                app:srcCompat="@drawable/ic_download_excel_1" />-->
+
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView25"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:text="@string/download_ex"-->
+            <!--                android:textSize="16sp"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView17"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView17"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView17" />-->
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView18"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="32dp"-->
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView17"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView17"-->
+            <!--                app:srcCompat="@drawable/ic_download_status" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView26"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:text="@string/download_st"-->
+            <!--                android:textSize="16sp"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView18"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView18"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView18" />-->
+
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView19"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="24dp"-->
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView18"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView18"-->
+            <!--                app:srcCompat="@drawable/ic_download" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView27"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:text="@string/download"-->
+            <!--                android:textSize="16sp"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView19"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView19"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView19" />-->
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView20"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="24dp"-->
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView19"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView19"-->
+            <!--                app:srcCompat="@drawable/ic_offline_download" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView28"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:text="@string/download_fo"-->
+            <!--                android:textSize="16sp"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView20"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView20"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView20" />-->
+
+
+            <!--            <View-->
+            <!--                android:id="@+id/viewId1"-->
+            <!--                android:layout_width="match_parent"-->
+            <!--                android:layout_height="@dimen/_1dp"-->
+            <!--                android:layout_marginTop="8dp"-->
+            <!--                android:background="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toStartOf="parent"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/imageView20" />-->
+
+
+            <!--            <ImageView-->
+            <!--                android:id="@+id/imageView21"-->
+            <!--                android:layout_width="wrap_content"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginTop="24dp"-->
+            <!--                android:paddingBottom="16dp"-->
+            <!--                app:layout_constraintStart_toStartOf="@+id/imageView20"-->
+            <!--                app:layout_constraintTop_toBottomOf="@+id/viewId1"-->
+            <!--                app:srcCompat="@drawable/ic_delete" />-->
+
+            <!--            <TextView-->
+            <!--                android:id="@+id/textView29"-->
+            <!--                android:layout_width="0dp"-->
+            <!--                android:layout_height="wrap_content"-->
+            <!--                android:layout_marginStart="8dp"-->
+            <!--                android:fontFamily="@font/hkgrotesk_semibold"-->
+            <!--                android:paddingBottom="16dp"-->
+            <!--                android:text="@string/delete"-->
+            <!--                android:textSize="16sp"-->
+            <!--                android:textColor="@color/toolbarTextColor"-->
+            <!--                app:layout_constraintBottom_toBottomOf="@+id/imageView21"-->
+            <!--                app:layout_constraintEnd_toEndOf="parent"-->
+            <!--                app:layout_constraintStart_toEndOf="@+id/imageView21"-->
+            <!--                app:layout_constraintTop_toTopOf="@+id/imageView21" />-->
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>

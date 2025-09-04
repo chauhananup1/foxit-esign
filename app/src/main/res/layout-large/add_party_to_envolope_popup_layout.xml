@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/createDocumentBottomSheet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:behavior_hideable="false"
+        app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+
+        <ImageView
+            android:id="@+id/crossImg"
+            android:layout_width="@dimen/_16sdp"
+            android:layout_height="@dimen/_16sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginTop="@dimen/_20sdp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:srcCompat="@drawable/ic_cross" />
+
+        <TextView
+            android:id="@+id/addRecipients"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_20sdp"
+            android:layout_marginEnd="@dimen/_8sdp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="@string/add_a_new_party_to_this_envelope"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_11ssp"
+            app:layout_constraintBottom_toBottomOf="@+id/crossImg"
+            app:layout_constraintEnd_toStartOf="@+id/addContactTv"
+            app:layout_constraintStart_toEndOf="@+id/crossImg"
+            app:layout_constraintTop_toTopOf="@+id/crossImg" />
+
+        <TextView
+            android:id="@+id/addContactTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:paddingTop="@dimen/_2sdp"
+            android:paddingBottom="@dimen/_2sdp"
+            android:text="@string/add_contact"
+            android:textColor="@color/tab_selected_color"
+            android:textSize="@dimen/_11ssp"
+            app:layout_constraintBottom_toBottomOf="@+id/addRecipients"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@+id/addRecipients" />
+
+
+        <EditText
+            android:id="@+id/editTextPersonFirstName"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_40sdp"
+            android:layout_marginEnd="@dimen/_10sdp"
+            android:background="@drawable/new_party_envelope_view_bg"
+            android:ems="10"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:hint="@string/first_name"
+            android:inputType="textPersonName"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_10ssp"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toStartOf="@+id/editTextPersonLastName"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/crossImg"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/textView52"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@color/white"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="@string/first_name"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintBottom_toTopOf="@+id/editTextPersonFirstName"
+            app:layout_constraintStart_toStartOf="@+id/editTextPersonFirstName"
+            app:layout_constraintTop_toTopOf="@+id/editTextPersonFirstName" />
+
+
+        <EditText
+            android:id="@+id/editTextPersonLastName"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_16sdp"
+            android:background="@drawable/new_party_envelope_view_bg"
+            android:ems="10"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:hint="@string/last_name"
+            android:inputType="textPersonName"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_10ssp"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintBottom_toBottomOf="@+id/editTextPersonFirstName"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/editTextPersonFirstName"
+            app:layout_constraintTop_toTopOf="@+id/editTextPersonFirstName"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/textView53"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@color/white"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="@string/last_name"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintBottom_toTopOf="@+id/editTextPersonLastName"
+            app:layout_constraintStart_toStartOf="@+id/editTextPersonLastName"
+            app:layout_constraintTop_toTopOf="@+id/editTextPersonLastName" />
+
+
+        <EditText
+            android:id="@+id/editTextPersonEmail"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:background="@drawable/new_party_envelope_view_bg"
+            android:ems="10"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:hint="@string/required"
+            android:inputType="textEmailAddress"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_10ssp"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintEnd_toEndOf="@+id/editTextPersonLastName"
+            app:layout_constraintStart_toStartOf="@+id/editTextPersonFirstName"
+            app:layout_constraintTop_toBottomOf="@+id/editTextPersonFirstName"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/textView54"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@color/white"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="Email"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintBottom_toTopOf="@+id/editTextPersonEmail"
+            app:layout_constraintStart_toStartOf="@+id/editTextPersonEmail"
+            app:layout_constraintTop_toTopOf="@+id/editTextPersonEmail" />
+
+
+        <com.hbb20.CountryCodePicker
+            android:id="@+id/editTextCountryCode"
+            android:layout_width="@dimen/_90sdp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:background="@drawable/new_party_envelope_view_bg"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            app:ccpDialog_allowSearch="true"
+            app:ccpDialog_keyboardAutoPopup="true"
+            app:ccp_autoDetectCountry="false"
+            app:ccp_countryPreference="us,in,nz,gb"
+            app:ccp_defaultPhoneCode="1"
+            app:ccp_padding="10dp"
+            app:ccp_showFlag="false"
+            app:ccp_showNameCode="false"
+            app:layout_constraintStart_toStartOf="@+id/editTextPersonEmail"
+            app:layout_constraintTop_toBottomOf="@+id/editTextPersonEmail"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/textView55"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@color/white"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="Country Code"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_10ssp"
+            app:layout_constraintBottom_toTopOf="@+id/editTextCountryCode"
+            app:layout_constraintStart_toStartOf="@+id/editTextCountryCode"
+            app:layout_constraintTop_toTopOf="@+id/editTextCountryCode" />
+
+
+        <EditText
+            android:id="@+id/editTextPersonMobileNumber"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:layout_marginEnd="@dimen/_16sdp"
+            android:background="@drawable/new_party_envelope_view_bg"
+            android:ems="10"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:hint="@string/enter_your_10_digit_mobile_no"
+            android:inputType="number"
+            android:maxLength="10"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_10ssp"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            app:layout_constraintBottom_toBottomOf="@+id/editTextCountryCode"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintHorizontal_bias="0.5"
+            app:layout_constraintStart_toEndOf="@+id/editTextCountryCode"
+            app:layout_constraintTop_toTopOf="@+id/editTextCountryCode"
+            tools:ignore="TouchTargetSizeCheck" />
+
+
+        <TextView
+            android:id="@+id/textView56"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@color/white"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="Mobile Number"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_10ssp"
+
+            app:layout_constraintBottom_toTopOf="@+id/editTextPersonMobileNumber"
+            app:layout_constraintStart_toStartOf="@+id/editTextPersonMobileNumber"
+            app:layout_constraintTop_toTopOf="@+id/editTextPersonMobileNumber" />
+
+        <CheckBox
+            android:id="@+id/addNewPartySelectThisPersonAsInCheckBox"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_30sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="@string/select_this_person_as_in_person_signer"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            android:gravity="center_vertical"
+            app:layout_constraintEnd_toEndOf="@+id/editTextPersonMobileNumber"
+            app:layout_constraintStart_toStartOf="@+id/editTextCountryCode"
+            app:layout_constraintTop_toBottomOf="@+id/editTextCountryCode"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/textViewPersonInPersonSigning"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:background="@drawable/new_party_envelope_view_bg"
+            android:ems="10"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:gravity="center_vertical"
+            android:hint="@string/required"
+            android:inputType="textEmailAddress"
+            android:maxLines="1"
+            android:paddingStart="@dimen/_10ssp"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="@+id/addNewPartySelectThisPersonAsInCheckBox"
+            app:layout_constraintStart_toStartOf="@+id/addNewPartySelectThisPersonAsInCheckBox"
+            app:layout_constraintTop_toBottomOf="@+id/addNewPartySelectThisPersonAsInCheckBox"
+            tools:ignore="TouchTargetSizeCheck" />
+
+        <TextView
+            android:id="@+id/inPersonSigningTitleTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/_10sdp"
+            android:background="@color/white"
+            android:fontFamily="@font/hkgrotesk_semibold"
+            android:text="In-person signing administrator"
+            android:textColor="@color/toolbarTextColor"
+            android:textSize="@dimen/_12ssp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toTopOf="@+id/textViewPersonInPersonSigning"
+            app:layout_constraintStart_toStartOf="@+id/textViewPersonInPersonSigning"
+            app:layout_constraintTop_toTopOf="@+id/textViewPersonInPersonSigning" />
+
+
+        <Button
+            android:id="@+id/addBtn"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_40sdp"
+            android:layout_marginStart="@dimen/_16sdp"
+            android:layout_marginTop="@dimen/_30sdp"
+            android:layout_marginEnd="@dimen/_16sdp"
+            android:layout_marginBottom="@dimen/_16sdp"
+            android:background="@drawable/documents_row_item_btn_bg"
+            android:text="@string/add"
+            android:textAllCaps="false"
+            android:textSize="@dimen/_12ssp"
+            android:textColor="@color/tab_selected_color"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/textViewPersonInPersonSigning"
+            tools:ignore="TouchTargetSizeCheck" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</layout>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/create_document_graph"
+    app:startDestination="@id/addDocummentFragment">
+
+
+    <fragment
+        android:id="@+id/addDocummentFragment"
+        android:name="com.foxitesign.presentation.createDocuments.selectfiles.AddDocumentFragment"
+        android:label=""
+        tools:layout="@layout/add_document_fragment">
+
+
+        <action
+            android:id="@+id/action_addDocummentFragment_to_addSignerFragment"
+            app:destination="@id/addSignerFragment" />
+        <action
+            android:id="@+id/action_addDocummentFragment_to_addSignerForTemplatesFragment"
+            app:destination="@id/addSignerForTemplatesFragment" />
+        <action
+            android:id="@+id/action_addDocummentFragment_to_templatesListForMoreSelectionFragment"
+            app:destination="@id/templatesListForMoreSelectionFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/addSignerFragment"
+        android:name="com.foxitesign.presentation.createDocuments.addsigner.AddSignerFragment"
+        android:label=""
+        tools:layout="@layout/add_signer_fragment">
+        <action
+            android:id="@+id/action_addSignerFragment_to_phoneBookUserFragment"
+            app:destination="@id/phoneBookUserFragment" />
+        <action
+            android:id="@+id/action_addSignerFragment_to_prepareDocumentFragment"
+            app:destination="@id/prepareDocumentFragment" />
+        <action
+            android:id="@+id/action_addSignerFragment_to_sendDocumentFragment"
+            app:destination="@id/sendDocumentFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/phoneBookUserFragment"
+        android:name="com.foxitesign.presentation.createDocuments.contactlist.PhoneBookUserFragment"
+        android:label=""
+        tools:layout="@layout/fragment_phone_book_user" />
+    <fragment
+        android:id="@+id/prepareDocumentFragment"
+        android:name="com.foxitesign.presentation.createDocuments.preparedocument.PrepareDocumentFragment"
+        android:label=""
+        tools:layout="@layout/prepare_document_fragment">
+        <action
+            android:id="@+id/action_prepareDocumentFragment_to_addSignerFragment"
+            app:destination="@id/addSignerFragment" />
+        <action
+            android:id="@+id/action_prepareDocumentFragment_to_sendDocumentFragment"
+            app:destination="@id/sendDocumentFragment" />
+        <action
+            android:id="@+id/action_prepareDocumentFragment_to_addDocummentFragment"
+            app:destination="@id/addDocummentFragment" />
+        <action
+            android:id="@+id/action_prepareDocumentFragment_to_addSignerForTemplatesFragment"
+            app:destination="@id/addSignerForTemplatesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/sendDocumentFragment"
+        android:name="com.foxitesign.presentation.createDocuments.senddocument.SendDocumentFragment"
+        android:label=""
+        tools:layout="@layout/send_document_fragment">
+
+    </fragment>
+    <fragment
+        android:id="@+id/addSignerForTemplatesFragment"
+        android:name="com.foxitesign.presentation.createDocuments.addsigner.AddSignerForTemplatesFragment"
+        android:label=""
+        tools:layout="@layout/add_signer_for_template">
+        <action
+            android:id="@+id/action_addSignerForTemplatesFragment_to_phoneBookUserFragment"
+            app:destination="@id/phoneBookUserFragment" />
+        <action
+            android:id="@+id/action_addSignerForTemplatesFragment_to_prepareDocumentFragment"
+            app:destination="@id/prepareDocumentFragment" />
+
+    </fragment>
+    <fragment
+        android:id="@+id/templatesListForMoreSelectionFragment"
+        android:name="com.foxitesign.presentation.dashboard.tmplates.TemplatesListForMoreSelectionFragment"
+        android:label=""
+        tools:layout="@layout/templates_list_fo_more_fragment">
+        <action
+            android:id="@+id/action_templatesListForMoreSelectionFragment_to_addDocummentFragment"
+            app:destination="@id/addDocummentFragment" />
+    </fragment>
+
+</navigation>

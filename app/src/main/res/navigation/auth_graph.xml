@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/auth_graph"
+    app:startDestination="@id/loginFragment">
+
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.foxitesign.presentation.authorization.login.LoginFragment"
+        android:label=""
+        tools:layout="@layout/login_fragment">
+        <action
+            android:id="@+id/action_loginFragment_to_webViewLoginFragment"
+            app:destination="@id/webViewLoginFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/webViewLoginFragment"
+        android:name="com.foxitesign.presentation.authorization.login.WebViewLoginFragment"
+        android:label=""
+        tools:layout="@layout/webview_login_fragment">
+        <action
+            android:id="@+id/action_webViewLoginFragment_to_loginFragment"
+            app:destination="@id/loginFragment"
+            app:popUpToInclusive="true"
+            app:popUpTo="@+id/auth_graph"/>
+    </fragment>
+</navigation>
